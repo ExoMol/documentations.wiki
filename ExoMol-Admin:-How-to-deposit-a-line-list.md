@@ -1,6 +1,6 @@
 ### Exomol admin
 
-1. Goto http://exomol.com/admin/
+1. Goto admin
 2. Add links, full links starting from /db/H2O/...., local file and description 
 3. Add data collection, add source, select and copy links to the panel on the right-hand side
 4. Spectroscopic model
@@ -13,7 +13,7 @@
 ### Deposit a spectroscopic model
 1. Copy input files to the line list folder (on exo-web), e.g. /srv/www/exomol3_data/NaH/23Na-1H/Rivlin
 2. Rename inp-file according with ExoMol convention, e.g. 23Na-1H__Rivlin__Level_X-X.inp
-3. At http://exomol.com/admin/,  section DATA->Links:
+3. At admin,  section DATA->Links:
    - Add links to all input files, and specify it in the form:
    /db//NaH/23Na-1H/Rivlin/23Na-1H__Rivlin__Level_X-X.inp
    - Add a description;
