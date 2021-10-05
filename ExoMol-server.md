@@ -1,5 +1,4 @@
-# ExoCross Exercises
+# Line list 
 
-## [Configuring the ExoCross session](https://github.com/Trovemaster/exocross/wiki/Configuring-the-ExoCross-session)
+## [How to deposit a line list](https://github.com/ExoMol/documentations/wiki/ExoMol-Admin:-How-to-deposit-a-line-list)
 
-## [Task 1: CO Doppler cross sections](https://github.com/Trovemaster/exocross/wiki/Task-1:-CO-Doppler-cross-sections)
